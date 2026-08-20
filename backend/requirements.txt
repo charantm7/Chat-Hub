@@ -4,7 +4,7 @@ pydantic
 dotenv
 passlib[bcrypt]
 alembic
-psycopg2
+psycopg2-binary
 authlib
 google-auth
 python-jose[cryptography]
