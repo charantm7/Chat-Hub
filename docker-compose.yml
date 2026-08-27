@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   zookeeper:
-    image: bitnami/zookeeper:3.9.1
+    image: soldevelo/zookeeper:3.9.5
     container_name: zookeeper
     environment:
       - ALLOW_ANONYMOUS_LOGIN=yes
